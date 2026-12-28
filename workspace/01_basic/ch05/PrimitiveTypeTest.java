@@ -8,7 +8,7 @@ public class PrimitiveTypeTest {
         age = 30;
         System.out.println(age+"안녕");
 
-        final float pi = 3.14f;
+        final double pi = 3.1415926535;
         System.out.println(pi+3+2);
     }
 }
